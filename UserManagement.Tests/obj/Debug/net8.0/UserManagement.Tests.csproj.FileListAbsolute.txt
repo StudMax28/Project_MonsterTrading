@@ -1,0 +1,6 @@
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\obj\Debug\net8.0\UserManagement.Tests.csproj.AssemblyReference.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\obj\Debug\net8.0\UserManagement.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\obj\Debug\net8.0\UserManagement.Tests.AssemblyInfoInputs.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\obj\Debug\net8.0\UserManagement.Tests.AssemblyInfo.cs
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\obj\Debug\net8.0\UserManagement.Tests.csproj.CoreCompileInputs.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\UserManagement.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_UserManagement.Tests

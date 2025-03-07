@@ -1,0 +1,14 @@
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\bin\Debug\net8.0\P_MonsterTrading_V1.exe
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\bin\Debug\net8.0\P_MonsterTrading_V1.deps.json
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\bin\Debug\net8.0\P_MonsterTrading_V1.runtimeconfig.json
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\bin\Debug\net8.0\P_MonsterTrading_V1.dll
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\bin\Debug\net8.0\P_MonsterTrading_V1.pdb
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.AssemblyInfoInputs.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.AssemblyInfo.cs
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.csproj.CoreCompileInputs.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.dll
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\refint\P_MonsterTrading_V1.dll
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.pdb
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\P_MonsterTrading_V1.genruntimeconfig.cache
+C:\Users\alber\Documents\FH-Technikum\3-Semester\SWEN1-C#\P_MonsterTrading_V1\P_MonsterTrading_V1\obj\Debug\net8.0\ref\P_MonsterTrading_V1.dll

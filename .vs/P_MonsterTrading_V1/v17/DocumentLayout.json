@@ -1,0 +1,938 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\statuscodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\statuscodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\router.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\router.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\irouter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\irouter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\httpresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\httpresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\httprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\httprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\httpmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\httpmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\traderequesttoobjekt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\traderequesttoobjekt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\trade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\trade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\models\\battleresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\models\\battleresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\usercardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\usercardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\traderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\traderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\packagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\packagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\iusercardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\iusercardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\itraderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\itraderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\ipackagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\ipackagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\ideckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\ideckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\icardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\icardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\deckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\deckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\dal\\cardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\dal\\cardsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\usercardsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\usercardsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\tradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\tradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\packageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\packageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\jwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\jwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\iusercardsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\iusercardsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\itradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\itradeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\ipackageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\ipackageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\ijwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\ijwttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\ideckservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\ideckservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\ibattleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\ibattleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\deckservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\deckservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\bll\\battleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\bll\\battleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\battleservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\battleservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\cardservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\cardservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\deckservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\deckservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\jwttokentests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\jwttokentests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\packageservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\packageservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\tradeservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\tradeservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\bll.tests\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EFC1C4-2311-4C82-85CE-AA1103B07A4C}|BLL.Tests\\Server.Tests.csproj|solutionrelative:bll.tests\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|c:\\users\\alber\\documents\\fh-technikum\\3-semester\\swen1-c#\\p_monstertrading_v1\\p_monstertrading_v1\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5E1923-5D5B-40C8-B26E-698A9C201DA0}|P_MonsterTrading_V1\\Server.csproj|solutionrelative:p_monstertrading_v1\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 220,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Router.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Router.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Router.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Router.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Router.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:44:48.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Program.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Program.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Program.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:44:43.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRouter.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\IRouter.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\IRouter.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\IRouter.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\IRouter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:44:38.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HttpResponse.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpResponse.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\HttpResponse.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpResponse.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\HttpResponse.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvxQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:44:19.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HttpRequest.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpRequest.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\HttpRequest.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpRequest.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\HttpRequest.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:43:12.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HttpMethod.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpMethod.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\HttpMethod.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpMethod.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\HttpMethod.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:43:08.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Enums.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\Enums.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIAwwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T12:06:50.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatusCodes.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\StatusCodes.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\StatusCodes.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\StatusCodes.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\StatusCodes.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T11:34:49.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HttpServer.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpServer.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\HttpServer.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\HttpServer.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\HttpServer.cs",
+              "ViewState": "AgIAANIBAAAAAAAAAAA1wN4BAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T21:00:58.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Deck.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\Deck.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Deck.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\Deck.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T19:40:06.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\Card.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Card.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\Card.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwBAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T10:41:14.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BattleResult.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\BattleResult.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\BattleResult.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\BattleResult.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\BattleResult.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAWwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T20:40:48.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Package.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Package.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\Package.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Package.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\Package.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:28:39.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\UserRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\UserRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\UserRepository.cs",
+              "ViewState": "AgIAADcBAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:56:36.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Trade.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Trade.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\Trade.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\Trade.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\Trade.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T22:24:18.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TradeRequestToObjekt.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\TradeRequestToObjekt.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\TradeRequestToObjekt.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\TradeRequestToObjekt.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\TradeRequestToObjekt.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T22:46:22.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Models\\User.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Models\\User.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:27:28.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserCardsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\UserCardsRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\UserCardsRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\UserCardsRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\UserCardsRepository.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAwFcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T09:57:20.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TradeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\TradeRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\TradeRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\TradeRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\TradeRepository.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAYwIcAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:39:31.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PackageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\PackageRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\PackageRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\PackageRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\PackageRepository.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwEIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:03:18.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IUserRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\IUserRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T13:25:13.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUserCardsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IUserCardsRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\IUserCardsRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IUserCardsRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\IUserCardsRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T23:55:52.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ITradeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\ITradeRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\ITradeRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\ITradeRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\ITradeRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:52:38.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IPackageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IPackageRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\IPackageRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IPackageRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\IPackageRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:56:27.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDeckRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IDeckRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\IDeckRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\IDeckRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\IDeckRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:38:45.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ICardsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\ICardsRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\ICardsRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\ICardsRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\ICardsRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:38:43.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\UserService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\UserService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\UserService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\UserService.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAIwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T20:26:29.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserCardsService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\UserCardsService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\UserCardsService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\UserCardsService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\UserCardsService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA3wB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:41:28.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TradeService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\TradeService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\TradeService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\TradeService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\TradeService.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAArwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:39:08.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PackageService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\PackageService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\PackageService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\PackageService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\PackageService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:03:21.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "JwtToken.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\JwtToken.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\JwtToken.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\JwtToken.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\JwtToken.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:46:13.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CardsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\CardsRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\CardsRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\CardsRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\CardsRepository.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAkwHoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T23:52:16.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeckRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\DeckRepository.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\DAL\\DeckRepository.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\DAL\\DeckRepository.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\DAL\\DeckRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAADwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:38:19.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IUserService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IUserService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IUserService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IUserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:35:28.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ITradeService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\ITradeService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\ITradeService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\ITradeService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\ITradeService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:52:23.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IPackageService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IPackageService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IPackageService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IPackageService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IPackageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T12:06:36.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IJwtToken.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IJwtToken.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IJwtToken.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IJwtToken.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IJwtToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T11:57:20.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IDeckService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IDeckService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IDeckService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IDeckService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IDeckService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T21:35:17.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IBattleService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IBattleService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IBattleService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IBattleService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IBattleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T10:44:03.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DeckService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\DeckService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\DeckService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\DeckService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\DeckService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:39:51.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserCardsService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IUserCardsService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\IUserCardsService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\IUserCardsService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\IUserCardsService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:47:33.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CardService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\CardService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\CardService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\CardService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\CardService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T21:36:57.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BattleService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\BattleService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\BattleService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\BattleService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\BattleService.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAswBgBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T14:17:49.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BattleServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\BattleServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\BattleServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\BattleServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\BattleServiceTests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:55:04.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CardServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\CardServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\CardServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\CardServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\CardServiceTests.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T17:31:31.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICardService.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\ICardService.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\BLL\\ICardService.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\BLL\\ICardService.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\BLL\\ICardService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T23:08:50.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DeckServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\DeckServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\DeckServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\DeckServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\DeckServiceTests.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwv04AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:57:23.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "JwtTokenTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\JwtTokenTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\JwtTokenTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\JwtTokenTests.cs",
+              "RelativeToolTip": "BLL.Tests\\JwtTokenTests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwCUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:59:03.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PackageServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\PackageServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\PackageServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\PackageServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\PackageServiceTests.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwGAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:58:35.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TradeServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\TradeServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\TradeServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\TradeServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\TradeServiceTests.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:57:45.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\UserServiceTests.cs",
+              "RelativeDocumentMoniker": "BLL.Tests\\UserServiceTests.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\BLL.Tests\\UserServiceTests.cs",
+              "RelativeToolTip": "BLL.Tests\\UserServiceTests.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAwwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T14:12:56.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "P_MonsterTrading_V1\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\alber\\Documents\\FH-Technikum\\3-Semester\\SWEN1-C#\\P_MonsterTrading_V1\\P_MonsterTrading_V1\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "P_MonsterTrading_V1\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T14:32:39.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 180,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
